@@ -1,0 +1,9 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
+  "name": "sixpair",
+  "version": "1.0.0",
+  "description": "Bluetooth MAC pairing tool for PS3 DualShock 3 and Navigation Controller",
+  "dependencies": [
+    "libusb"
+  ]
+}

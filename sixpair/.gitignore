@@ -1,0 +1,9 @@
+build/
+out/
+.vs/
+.vscode/
+CMakeSettings.json
+vcpkg_installed/
+*.exe
+*.obj
+*.pdb
